@@ -24,6 +24,7 @@ source .venv/bin/activate
 
 pip install -r requirements.txt
 ```
+<img width="1568" height="786" alt="image" src="https://github.com/user-attachments/assets/c9bc0753-7caa-4a5c-95fe-4a2e114f001f" />
 
 Place a clip under `input_videos/` and ball weights under `models/best_100.pt`, then run:
 
